@@ -1,0 +1,27 @@
+1: clone a website -> copy url from github 
+                     give command on terminal " git clone url"
+
+2: cd -> change directory(folder)
+3: clear ->   clear terminal     
+4: ls ->list file ,give all file
+   there are two types of file  visible and hidden 
+   hidden one are acces by terminall 
+5: ls -Force  ->  to see hidden file    
+
+6: git status -> shows the current state of your Git repository, including:
+
+✅ Which files are modified
+➕ Which files are staged (ready to commit)
+❌ Which files are untracked
+🔀 Which branch you’re on
+
+there are 4 status : untracted,modified,staged,unmodified
+ untracked:new file that  git doesnot tracked
+ modified: some change
+ staged: file is ready to committed
+ unmodified: unchanged0
+
+
+7: git add <-file name->  ->use to add new or changed file in your working directory to the git staing area
+8: git add .    -> if have multiple file to add
+
